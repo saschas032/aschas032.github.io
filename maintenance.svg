@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+<rect width="900" height="600" fill="#e4e8eb"/>
+<circle cx="760" cy="105" r="90" fill="#fff" opacity=".25"/>
+<circle cx="450" cy="285" r="120" fill="#2d353c"/><circle cx="450" cy="285" r="52" fill="#d98c2b"/><path d="M450 95 L470 160 L540 165 L485 205 L505 270 L450 230 L395 270 L415 205 L360 165 L430 160 Z" fill="#5f6b75"/>
+<text x="450" y="520" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#20262c">Routine Maintenance</text>
+</svg>
